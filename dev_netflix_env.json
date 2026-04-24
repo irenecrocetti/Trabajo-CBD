@@ -1,9 +1,0 @@
-{
-  "variables" : [
-    {
-      "name" : "DATA_DIR",
-      "value" : "/home/aarrigoni/Documents/CBD/archive",
-      "description" : ""
-    }
-  ]
-}
