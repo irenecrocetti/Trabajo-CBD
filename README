@@ -1,0 +1,44 @@
+PROYECTO ETL CON APACHE HOP: ANÁLISIS DE NETFLIX
+
+En el contexto de nuestro proyecto, utilizaremos el conjunto de datos "Netflix Movies and TV Shows" de Kaggle. Aplicaremos un proceso ETL (Extracción, Transformación y Carga) utilizando la plataforma Apache Hop. 
+
+A continuación, se facilitan los enlaces y las instrucciones necesarias:
+
+
+1. OBTENCIÓN DE LOS DATOS
+
+Los datos originales pueden descargarse en formato CSV a través del siguiente enlace:
+- Dataset en Kaggle: https://www.kaggle.com/datasets/shivamb/netflix-shows
+
+
+2. INSTALACIÓN Y EJECUCIÓN DE APACHE HOP
+
+INSTALACIÓN
+Para este proyecto, se utiliza la siguiente versión:
+- Descarga: Apache Hop 2.17 (6 de febrero de 2026, Binarios) - https://hop.apache.org/download/
+
+Pasos para la instalación:
+1. Descargue el archivo .zip desde el enlace oficial.
+2. Descomprima el archivo en una carpeta local de su elección (ej. /opt/hop o C:\hop). Apache Hop es una herramienta portátil y no requiere un proceso de instalación complejo.
+
+
+EJECUCIÓN (Hop GUI)
+Abra la carpeta que acaba de extraer. En ella encontrará varios archivos y carpetas. Para abrir la interfaz visual (Hop GUI), debe ejecutar el script correspondiente a su sistema operativo.
+
+EN LINUX:
+Abra su terminal, navegue hasta la carpeta extraída y ejecute el script hop-gui.sh. 
+
+Los comandos correspondientes son:
+
+1. Acceder a la carpeta:
+   cd /ruta/hacia/su/directorio/hop
+
+2. Lanzar el script:
+   ./hop-gui.sh
+
+(Nota: Si recibe un error de permisos, asegúrese de otorgar permisos de ejecución con el comando: chmod +x hop-gui.sh).
+
+
+EN WINDOWS:
+Busque y ejecute el archivo por lotes:
+- hop-gui.bat
